@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Streamflix</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="/CSS/style.css" />
+</head>
+
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">Streamflix</div>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#about">About</a>
+                <a href="#movies">Movies</a>
+                <a href="#contact">Contact</a>
+
+                <a class="download-btn" href="#">
+                    <span class="dl-icon">⬇</span> Download
+                </a>
+            </nav>
+
+            <div class="burger" id="burger">
+                ☰
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Watch Free Online <br>Movies & TV Shows In HD</h1>
+        <h2>Watch Free Online Movies and TV Shows In HD <br>Watch Unlimited Movies and TV Shows In Full HD Seamlessly Without Any Kind Of <br>Subscription.</h2>
+    </section>
+
+   
+
+    <section id="about" class="about-section">
+        <div class="about-text">
+            Our app is your one-stop-shop for the latest and greatest in entertainment. Whether you're looking for the latest web series or want to catch up on 
+            your favorite show, we've got you covered. With our easy-to-use interface and vast collection of content, you'll never run out of options for what to watch.
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>CONTACT</h2>
+        <p class="contact-sub">Send us your valuable suggestions and thoughts</p>
+
+        <form class="contact-form">
+            <div class="row">
+                <input type="text" placeholder="Name" required />
+                <input type="email" placeholder="Email" required />
+            </div>
+
+            <textarea placeholder="Message" required></textarea>
+
+            <button type="submit" class="send-btn">SEND FORM</button>
+        </form>
+    </section>
+
+    <section class="register-section">
+        <h2>Create Your Account</h2>
+
+        <form id="registerForm" class="reg-form">
+
+            <input type="text" id="regName" placeholder="Full Name" required />
+
+            <input type="email" id="regEmail" placeholder="Email Address" required />
+
+            <div class="password-wrap">
+                <input type="password" id="regPass" placeholder="Password" required />
+                <span class="toggle-pass" id="togglePass">👁</span>
+            </div>
+
+            <button type="submit" class="register-btn">REGISTER</button>
+        </form>
+
+        <p class="reg-msg" id="regMsg"></p>
+    </section>
+
+    <button id="scrollTop" class="scroll-top">↑</button>
+
+  <div class="cookie-box" id="cookieBox">
+    <p>We use cookies to improve your experience.</p>
+    <button class="cookie-accept" id="cookieAccept">Accept</button>
+</div>
+    <footer class="footer">
+        © Copyright 2025 Streamflix – All Rights Reserved
+    </footer>
+
+    <script src="/JS/scipt.js"></script>
+</body>
+</html>
